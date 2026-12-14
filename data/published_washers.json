@@ -801,5 +801,16 @@
     "orifice": 4.0,
     "sc_in": 16,
     "date": "2026-12-01"
+  },
+  {
+    "washer_name": "Pressure Washer Nozzle Sizes Explained",
+    "slug": "pressure-washer-nozzle-sizes-explained-nozzle-surface-cleaner-calculator",
+    "title": "Pressure Washer Nozzle Sizes Explained Orifice Nozzle, Surface Cleaner & PSI Calculator (2026)",
+    "description": "Calculate exact nozzle orifice size (#4.0), max rotary surface cleaner diameter (16\"), dual-tip code (25020), and 16,000 Cleaning Units for Pressure Washer Nozzle Sizes Explained.",
+    "psi": 4000,
+    "gpm": 4.0,
+    "orifice": 4.0,
+    "sc_in": 16,
+    "date": "2026-12-14"
   }
 ]

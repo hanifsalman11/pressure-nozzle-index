@@ -823,5 +823,16 @@
     "orifice": 3.0,
     "sc_in": 10,
     "date": "2026-12-17"
+  },
+  {
+    "washer_name": "Dewalt Pressure Washer Oil Type",
+    "slug": "dewalt-pressure-washer-oil-type-nozzle-surface-cleaner-calculator",
+    "title": "Dewalt Pressure Washer Oil Type Orifice Nozzle, Surface Cleaner & PSI Calculator (2026)",
+    "description": "Calculate exact nozzle orifice size (#4.0), max rotary surface cleaner diameter (16\"), dual-tip code (25020), and 16,000 Cleaning Units for Dewalt Pressure Washer Oil Type.",
+    "psi": 4000,
+    "gpm": 4.0,
+    "orifice": 4.0,
+    "sc_in": 16,
+    "date": "2026-12-18"
   }
 ]

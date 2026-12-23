@@ -856,5 +856,16 @@
     "orifice": 4.0,
     "sc_in": 16,
     "date": "2026-12-22"
+  },
+  {
+    "washer_name": "Simpson Powershot Generator",
+    "slug": "simpson-powershot-generator-nozzle-surface-cleaner-calculator",
+    "title": "Simpson Powershot Generator Orifice Nozzle, Surface Cleaner & PSI Calculator (2026)",
+    "description": "Calculate exact nozzle orifice size, rotary surface cleaner diameter, dual-tip MEG codes, and hose PSI loss for Simpson Powershot Generator.",
+    "psi": 4000,
+    "gpm": 4.0,
+    "orifice": 4.0,
+    "sc_in": 16,
+    "date": "2026-12-23"
   }
 ]
